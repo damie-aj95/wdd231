@@ -537,3 +537,107 @@ body.dark-mode .join-form input[type="submit"] {
     opacity: 1;
   }
 }
+
+/* DISCOVER PAGE */
+
+.visit-message {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.discover-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+.card-1 {
+  grid-area: card1;
+}
+
+.card-2 {
+  grid-area: card2;
+}
+
+.card-3 {
+  grid-area: card3;
+}
+
+.card-4 {
+  grid-area: card4;
+}
+
+.card-5 {
+  grid-area: card5;
+}
+
+.card-6 {
+  grid-area: card6;
+}
+
+.card-7 {
+  grid-area: card7;
+}
+
+.card-8 {
+  grid-area: card8;
+}
+
+.discover-card {
+  background-color: var(--card-background);
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 1rem;
+}
+
+.discover-card h2 {
+  color: var(--primary-color);
+  padding: 0 1rem;
+}
+
+.discover-card figure {
+  margin: 0;
+}
+
+.discover-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.discover-card address {
+  font-style: normal;
+  font-weight: 700;
+  padding: 1rem 1rem 0.5rem;
+}
+
+.discover-card p {
+  padding: 0 1rem;
+  line-height: 1.6;
+}
+
+.discover-card button {
+  margin: 0 1rem;
+  padding: 0.7rem 1rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  cursor: pointer;
+}
