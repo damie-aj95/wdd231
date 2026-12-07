@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore Nigerian food and discover traditional dishes, their regions, categories and preparation times."
+    >
+    <meta name="author" content="Damilare Samuel Ajayi">
+
+    <meta property="og:title" content="Nigerian Recipes | Naija Food Guide">
+    <meta property="og:description" content="Explore popular Nigerian dishes and traditional recipes.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hero.webp">
+
+    <title>Nigerian Recipes | Naija Food Guide</title>
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/recipes.js" type="module"></script>
+    <script src="scripts/date.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <a href="index.html">
+            <span class="logo">NG</span>
+            <span>Naija Food Guide</span>
+        </a>
+    </div>
+
+    <button
+        id="menu-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+    >
+        ☰
+    </button>
+
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html" class="active" aria-current="page">Recipes</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="intro">
+        <h1>Explore Nigerian Recipes</h1>
+
+        <p>
+            Discover popular Nigerian dishes from different parts of the country.
+            Learn about their ingredients, flavours and preparation times.
+        </p>
+    </section>
+
+    <section class="featured">
+        <h2>Our Nigerian Dishes</h2>
+
+        <div id="recipe-container" class="recipe-grid">
+            <p>Loading recipes...</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Naija Food Guide</p>
+     <p>Current Date: <span id="current-date"></span></p>
+    <p>Created by Damilare Samuel Ajayi | WDD231</p>
+    <p><a href="attributions.html">Attributions</a></p>
+    <p><a href="#">Project Demonstration Video</a></p>
+</footer>
+
+</body>
+</html>

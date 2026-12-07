@@ -1,0 +1,138 @@
+
+[
+    {
+        "id": 1,
+        "name": "Jollof Rice",
+        "region": "West Africa",
+        "category": "Rice Dishes",
+        "description": "A popular rice dish cooked in a rich tomato and pepper sauce.",
+        "preparationTime": "45 minutes",
+        "image": "jollof-rice.webp"
+    },
+    {
+        "id": 2,
+        "name": "Egusi Soup",
+        "region": "Southern Nigeria",
+        "category": "Soups",
+        "description": "A thick Nigerian soup made with ground melon seeds and leafy vegetables.",
+        "preparationTime": "60 minutes",
+        "image": "egusi-soup.webp"
+    },
+    {
+        "id": 3,
+        "name": "Pounded Yam and Egusi",
+        "region": "Southern Nigeria",
+        "category": "Swallow",
+        "description": "A traditional combination of smooth pounded yam served with egusi soup.",
+        "preparationTime": "60 minutes",
+        "image": "pounded-yam-egusi.webp"
+    },
+    {
+        "id": 4,
+        "name": "Afang Soup",
+        "region": "Cross River and Akwa Ibom",
+        "category": "Soups",
+        "description": "A vegetable-rich soup prepared with afang and waterleaf.",
+        "preparationTime": "50 minutes",
+        "image": "afang-soup.webp"
+    },
+    {
+        "id": 5,
+        "name": "Moi Moi",
+        "region": "Across Nigeria",
+        "category": "Bean Dishes",
+        "description": "A steamed bean pudding made from blended beans, peppers and seasonings.",
+        "preparationTime": "60 minutes",
+        "image": "moi-moi.webp"
+    },
+    {
+        "id": 6,
+        "name": "Akara",
+        "region": "Across Nigeria",
+        "category": "Snacks",
+        "description": "A popular fried bean cake commonly enjoyed for breakfast.",
+        "preparationTime": "30 minutes",
+        "image": "akara.webp"
+    },
+    {
+        "id": 7,
+        "name": "Suya",
+        "region": "Northern Nigeria",
+        "category": "Grilled Dishes",
+        "description": "Spiced grilled meat served with onions, tomatoes and fresh vegetables.",
+        "preparationTime": "35 minutes",
+        "image": "suya.webp"
+    },
+    {
+        "id": 8,
+        "name": "Ofada Rice and Ayamase",
+        "region": "Southwestern Nigeria",
+        "category": "Rice Dishes",
+        "description": "Local rice served with a rich green pepper sauce known as ayamase.",
+        "preparationTime": "50 minutes",
+        "image": "ofada-rice.webp"
+    },
+    {
+        "id": 9,
+        "name": "Efo Riro",
+        "region": "Southwestern Nigeria",
+        "category": "Soups",
+        "description": "A delicious spinach-based vegetable soup cooked with peppers and assorted ingredients.",
+        "preparationTime": "45 minutes",
+        "image": "efo-riro.webp"
+    },
+    {
+        "id": 10,
+        "name": "Amala and Ewedu",
+        "region": "Southwestern Nigeria",
+        "category": "Swallow",
+        "description": "A traditional Yoruba meal combining amala, ewedu soup and stew.",
+        "preparationTime": "40 minutes",
+        "image": "amala-ewedu.webp"
+    },
+    {
+        "id": 11,
+        "name": "Pepper Soup",
+        "region": "Across Nigeria",
+        "category": "Soups",
+        "description": "A light, spicy soup prepared with traditional Nigerian spices.",
+        "preparationTime": "45 minutes",
+        "image": "pepper-soup.webp"
+    },
+    {
+        "id": 12,
+        "name": "Edikang Ikong",
+        "region": "Akwa Ibom and Cross River",
+        "category": "Soups",
+        "description": "A vegetable soup made with pumpkin leaves, waterleaf and other ingredients.",
+        "preparationTime": "55 minutes",
+        "image": "edikang-ikong.webp"
+    },
+    {
+        "id": 13,
+        "name": "Beans and Plantain",
+        "region": "Across Nigeria",
+        "category": "Bean Dishes",
+        "description": "A filling meal of cooked beans served with ripe fried or boiled plantain.",
+        "preparationTime": "50 minutes",
+        "image": "beans-plantain.webp"
+    },
+    {
+        "id": 14,
+        "name": "Nkwobi",
+        "region": "Southeastern Nigeria",
+        "category": "Traditional Dishes",
+        "description": "A traditional Igbo dish made with cow foot in a rich spicy sauce.",
+        "preparationTime": "90 minutes",
+        "image": "nkwobi.webp"
+    },
+    {
+        "id": 15,
+        "name": "Boli and Groundnut",
+        "region": "Southern Nigeria",
+        "category": "Snacks",
+        "description": "Roasted ripe plantain served with roasted groundnuts.",
+        "preparationTime": "25 minutes",
+        "image": "boli-groundnut.webp"
+    }
+]

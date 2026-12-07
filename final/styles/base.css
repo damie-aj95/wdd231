@@ -1,0 +1,415 @@
+/* GENERAL STYLES */
+
+:root {
+    --primary-color: #008751;
+    --secondary-color: #F4B942;
+    --background-color: #FFFDF7;
+    --text-color: #333333;
+    --white-color: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.3;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.brand a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.logo {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 0.4rem;
+    border-radius: 8px;
+}
+
+/* NAVIGATION */
+
+#menu-btn {
+    background: none;
+    border: none;
+    color: var(--white-color);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav.open {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+nav li {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+nav a {
+    display: block;
+    padding: 0.8rem;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--secondary-color);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 3rem 7%;
+    background-color: #e8f3ec;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("../images/hero.webp");
+    background-size: cover;
+    background-position: center;
+    color: var(--white-color);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.eyebrow {
+    color: var(--secondary-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: #222222;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* INTRODUCTION */
+
+.intro,
+.featured {
+    padding: 3rem 7%;
+    text-align: center;
+}
+
+.intro h2,
+.featured h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* DISH GRID */
+
+.dish-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.dish-card {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.dish-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.dish-card-content {
+    padding: 1rem;
+}
+
+.dish-card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: var(--secondary-color);
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* RECIPE PAGE */
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.recipe-card {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.recipe-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.recipe-content {
+    padding: 1rem;
+}
+
+.recipe-content h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.recipe-content p {
+    margin: 0.6rem 0;
+}
+
+/* ABOUT PAGE */
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2rem 7%;
+}
+
+.about-content h2,
+.contact-section h2 {
+    color: var(--primary-color);
+}
+
+.contact-section {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 2rem 7% 4rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+dialog[open] {
+    animation: dialog-appear 0.2s ease-out;
+}
+
+@keyframes dialog-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INFORMATION DIALOG */
+dialog {
+    max-width: 500px;
+    width: 90%;
+    padding: 2rem;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+dialog h2 {
+    color: var(--primary-color);
+}
+
+dialog button {
+    border: none;
+    cursor: pointer;
+}
+
+/* FORM ACTION PAGE */
+.submitted-info {
+    max-width: 650px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.submitted-info h2 {
+    color: var(--primary-color);
+}
+
+.submitted-info p {
+    margin: 0.8rem 0;
+}
+
+.submitted-info a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* ATTRIBUTION PAGE */
+
+.intro ul {
+    max-width: 750px;
+    margin: 2rem auto;
+    padding-left: 2rem;
+    text-align: left;
+}
+
+.intro li {
+    margin-bottom: 1rem;
+}
+
+.intro li a {
+    color: var(--primary-color);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.intro li a:hover {
+    color: #005c38;
+}

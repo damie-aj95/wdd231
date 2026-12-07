@@ -1,0 +1,97 @@
+
+/* TABLET AND DESKTOP STYLES */
+
+@media screen and (min-width: 700px) {
+
+    /* HEADER */
+    header {
+        padding: 1rem 5%;
+        flex-wrap: nowrap;
+    }
+
+    .brand a {
+        font-size: 1.3rem;
+    }
+
+    /* NAVIGATION */
+    #menu-btn {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        margin: 0;
+    }
+
+    nav li {
+        border: none;
+    }
+
+    nav a {
+        padding: 0.5rem;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        min-height: 500px;
+        padding: 4rem 10%;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    /* INTRODUCTION */
+    .intro,
+    .featured {
+        padding: 4rem 8%;
+    }
+
+    .intro h2,
+    .featured h2 {
+        font-size: 2rem;
+    }
+
+    /* DISH AND RECIPE GRIDS */
+    .dish-grid,
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
+
+/* LARGE DESKTOP SCREENS */
+
+@media screen and (min-width: 1000px) {
+
+    .hero {
+        min-height: 580px;
+        padding-left: 12%;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    /* DISH AND RECIPE GRIDS */
+    .dish-grid,
+    .recipe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .intro,
+    .featured {
+        padding: 5rem 10%;
+    }
+}
