@@ -71,3 +71,18 @@ if (visitMessage) {
 
     localStorage.setItem("lastVisit", currentVisit);
 }
+
+// CONTROL THE RECIPE DIALOG
+const recipeDialog = document.querySelector("#recipe-dialog");
+const openDialogButton = document.querySelector("#open-dialog");
+const closeDialogButton = document.querySelector("#close-dialog");
+
+if (recipeDialog && openDialogButton && closeDialogButton) {
+    openDialogButton.addEventListener("click", () => {
+        recipeDialog.showModal();
+    });
+
+    closeDialogButton.addEventListener("click", () => {
+        recipeDialog.close();
+    });
+}
