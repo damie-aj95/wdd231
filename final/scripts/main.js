@@ -1,13 +1,10 @@
+import { displayDate } from "./date.js";
+
+displayDate();
 
 // SELECT HTML ELEMENTS
 const featuredContainer = document.querySelector("#featured-dishes");
-const yearSpan = document.querySelector("#year");
 const visitMessage = document.querySelector("#visit-message");
-
-// DISPLAY CURRENT YEAR
-if (yearSpan) {
-    yearSpan.textContent = new Date().getFullYear();
-}
 
 // DISPLAY FEATURED DISHES
 async function getFeaturedDishes() {

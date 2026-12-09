@@ -22,7 +22,7 @@ async function getRecipes() {
 }
 
 // DISPLAY RECIPE CARDS
-function displayRecipes(recipes) {
+export function displayRecipes(recipes) {
     recipeContainer.innerHTML = "";
 
     recipes.forEach((recipe) => {
